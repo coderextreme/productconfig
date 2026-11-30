@@ -2,6 +2,7 @@
   "type": "module",
   "scripts": {
     "start": "bash app.sh",
+    "dev": "bash app.sh",
     "hexagons": "node hexagons.mjs",
     "images": "bash createimages.sh"
   },

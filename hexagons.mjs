@@ -37,7 +37,7 @@ async function readNestedFileSystem(dirPath, ext, level) {
 }
 
 async function generateShapes(targetDirectory, targetExtension) {
-    let x3dscene   = await Browser.createX3DFromURL(new X3D.MFString(["file:///home/yottzumm/productconfig/hexagons.x3d"]));
+    let x3dscene   = await Browser.createX3DFromURL(new X3D.MFString(["file:///"+process.env.HOME+"/productconfig/hexagons.x3d"]));
     let shapeContainer = x3dscene.getNamedNode('shapeContainer');
     const files = await readNestedFileSystem(targetDirectory, targetExtension, 0);
     // console.log("Files", files);
@@ -149,7 +149,7 @@ async function generateShapes(targetDirectory, targetExtension) {
 
 async function initialize() {
 
-    let targetDirectory = '/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring';
+    let targetDirectory = process.env.HOME+'/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring';
     let targetExtension = '.x3d';
     generateShapes(targetDirectory, targetExtension);
 }
