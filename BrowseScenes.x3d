@@ -45,7 +45,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.444363 0.8515708 0.7398487'/>
+                  diffuseColor='0.3625169 0.1818303 0.9766537'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -58,7 +58,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.2715274 0.5433722 0.2501209'/>
+                  diffuseColor='0.7494732 0.6301665 0.5592136'/>
               <ImageTexture DEF='_4'
                   url='"images/AllCharactersMainStage.png"'/>
             </Appearance>
@@ -84,7 +84,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.0370086 0.5739045 0.01786679'/>
+                  diffuseColor='0.4617821 0.1972706 0.3695186'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -97,7 +97,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.5502743 0.4064727 0.9017022'/>
+                  diffuseColor='0.5321881 0.09055711 0.4775653'/>
               <ImageTexture DEF='_8'
                   url='"images/Bushes.png"'/>
             </Appearance>
@@ -123,7 +123,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.5123498 0.210153 0.3005719'/>
+                  diffuseColor='0.6569658 0.4045478 0.7376041'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -136,7 +136,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.195349 0.1866619 0.382629'/>
+                  diffuseColor='0.5583517 0.5851211 0.2113253'/>
               <ImageTexture DEF='_12'
                   url='"images/Cane.png"'/>
             </Appearance>
@@ -162,7 +162,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.6919666 0.9045512 0.4307675'/>
+                  diffuseColor='0.9262936 0.4129417 0.9445186'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -175,7 +175,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.8335746 0.6159197 0.7903962'/>
+                  diffuseColor='0.4489497 0.4601016 0.7239089'/>
               <ImageTexture DEF='_16'
                   url='"images/Flower.png"'/>
             </Appearance>
@@ -201,7 +201,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9699983 0.1237693 0.7579406'/>
+                  diffuseColor='0.04309401 0.7924193 0.4872624'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -214,7 +214,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.6874772 0.2368622 0.1998097'/>
+                  diffuseColor='0.6869267 0.4527757 0.6368686'/>
               <ImageTexture DEF='_20'
                   url='"images/FlowerGardens.png"'/>
             </Appearance>
@@ -240,7 +240,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.5573098 0.6703418 0.9503933'/>
+                  diffuseColor='0.4277679 0.7024314 0.7651194'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -253,7 +253,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.7310625 0.6097128 0.721955'/>
+                  diffuseColor='0.5627735 0.213908 0.4314418'/>
               <ImageTexture DEF='_24'
                   url='"images/FlowerSet.png"'/>
             </Appearance>
@@ -279,7 +279,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.7452456 0.9642897 0.2693083'/>
+                  diffuseColor='0.8966922 0.1957491 0.9393108'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -292,7 +292,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.3176338 0.1354892 0.09123587'/>
+                  diffuseColor='0.01001212 0.002708323 0.2993791'/>
               <ImageTexture DEF='_28'
                   url='"images/Gramps11ConversionCastle.png"'/>
             </Appearance>
@@ -318,7 +318,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.5584554 0.3654173 0.7071772'/>
+                  diffuseColor='0.02787951 0.9277591 0.4420538'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -331,7 +331,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.8302553 0.0312554 0.0593145'/>
+                  diffuseColor='0.9156629 0.7817199 0.3405758'/>
               <ImageTexture DEF='_32'
                   url='"images/Gramps11ConversionSunrize.png"'/>
             </Appearance>
@@ -357,7 +357,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.4801759 0.2158864 0.6252291'/>
+                  diffuseColor='0.6893238 0.7658107 0.06434643'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -370,7 +370,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9361754 0.8952611 0.8185929'/>
+                  diffuseColor='0.4087216 0.6620483 0.8957971'/>
               <ImageTexture DEF='_36'
                   url='"images/GrampsModified.png"'/>
             </Appearance>
@@ -396,7 +396,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.8166839 0.7980448 0.3585067'/>
+                  diffuseColor='0.9003689 0.6228 0.7147757'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -409,7 +409,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.4169513 0.8800128 0.6559655'/>
+                  diffuseColor='0.3837269 0.8484947 0.02077011'/>
               <ImageTexture DEF='_40'
                   url='"images/LeifAnimated.png"'/>
             </Appearance>
@@ -435,7 +435,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.1541559 0.2032384 0.1926763'/>
+                  diffuseColor='0.3907374 0.3274776 0.4949326'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -448,7 +448,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.02467463 0.6633329 0.433581'/>
+                  diffuseColor='0.8919412 0.2525199 0.06594369'/>
               <ImageTexture DEF='_44'
                   url='"images/LilyAnimated.png"'/>
             </Appearance>
@@ -474,7 +474,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.4376056 0.3126452 0.6502489'/>
+                  diffuseColor='0.6540927 0.5184952 0.8591602'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -487,7 +487,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.8387403 0.910495 0.5622062'/>
+                  diffuseColor='0.4998137 0.1298509 0.1922489'/>
               <ImageTexture DEF='_48'
                   url='"images/PathMeshTopSurface.png"'/>
             </Appearance>
@@ -513,7 +513,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.1120919 0.70563 0.7464927'/>
+                  diffuseColor='0.9522599 0.5135999 0.1905692'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -526,7 +526,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.5306466 0.9934646 0.1709807'/>
+                  diffuseColor='0.8151561 0.08410754 0.3283891'/>
               <ImageTexture DEF='_52'
                   url='"images/Pathway.png"'/>
             </Appearance>
@@ -552,7 +552,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.1997619 0.1529333 0.6075439'/>
+                  diffuseColor='0.9022146 0.1219121 0.6944186'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -565,7 +565,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.4062693 0.2839969 0.1087451'/>
+                  diffuseColor='0.7123652 0.652291 0.8260386'/>
               <ImageTexture DEF='_56'
                   url='"images/TestCycleTimeStart.png"'/>
             </Appearance>
@@ -591,7 +591,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.7245915 0.5858819 0.3322762'/>
+                  diffuseColor='0.1663671 0.03981384 0.2986796'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -604,7 +604,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9920815 0.3436294 0.7472961'/>
+                  diffuseColor='0.6496177 0.6453558 0.05873623'/>
               <ImageTexture DEF='_60'
                   url='"images/TufaniAnimated.png"'/>
             </Appearance>
@@ -630,7 +630,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.05379896 0.5433837 0.8655643'/>
+                  diffuseColor='0.6278717 0.727393 0.8759868'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -643,7 +643,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.7358495 0.1872699 0.636891'/>
+                  diffuseColor='0.2980665 0.4873386 0.08012177'/>
               <ImageTexture DEF='_64'
                   url='"images/0WSMainStage08c.png"'/>
             </Appearance>
@@ -669,7 +669,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.1477171 0.07652301 0.4477884'/>
+                  diffuseColor='0.731627 0.05040677 0.9417198'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -682,7 +682,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.8762895 0.2168112 0.6059112'/>
+                  diffuseColor='0.663691 0.5950701 0.1220181'/>
               <ImageTexture DEF='_68'
                   url='"images/0WSMainStage09g.png"'/>
             </Appearance>
@@ -708,7 +708,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9044518 0.2395033 0.9114624'/>
+                  diffuseColor='0.7761146 0.7964422 0.6890832'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -721,7 +721,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.1830277 0.2531664 0.9257874'/>
+                  diffuseColor='0.7978748 0.8301817 0.3677625'/>
               <ImageTexture DEF='_72'
                   url='"images/CaneFit.png"'/>
             </Appearance>
@@ -747,7 +747,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.5209684 0.3807266 0.06439949'/>
+                  diffuseColor='0.4059408 0.4143679 0.5671581'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -760,7 +760,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.06784828 0.0116967 0.8234365'/>
+                  diffuseColor='0.2478028 0.333289 0.531331'/>
               <ImageTexture DEF='_76'
                   url='"images/FlowerGardens.png"'/>
             </Appearance>
@@ -786,7 +786,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.4152135 0.7390007 0.758284'/>
+                  diffuseColor='0.3526538 0.02554479 0.804389'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -799,7 +799,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.8059349 0.9807321 0.5650867'/>
+                  diffuseColor='0.101998 0.3756224 0.6190127'/>
               <ImageTexture DEF='_80'
                   url='"images/FlowerSet.png"'/>
             </Appearance>
@@ -825,7 +825,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.8951029 0.3530482 0.1457753'/>
+                  diffuseColor='0.1675896 0.9028861 0.9155065'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -838,7 +838,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.3704068 0.1510767 0.4569462'/>
+                  diffuseColor='0.422082 0.8571209 0.496456'/>
               <ImageTexture DEF='_84'
                   url='"images/GrKidsBox.png"'/>
             </Appearance>
@@ -864,7 +864,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.2207183 0.09400132 0.8653119'/>
+                  diffuseColor='0.9175806 0.5189916 0.457721'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -877,7 +877,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.6745768 0.4239313 0.5565127'/>
+                  diffuseColor='0.8798394 0.06709405 0.9505914'/>
               <ImageTexture DEF='_88'
                   url='"images/Gramps11.png"'/>
             </Appearance>
@@ -903,7 +903,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.3466711 0.4866573 0.6248394'/>
+                  diffuseColor='0.05531754 0.7706346 0.1952853'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -916,7 +916,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.4063456 0.9786548 0.2627501'/>
+                  diffuseColor='0.265334 0.8808257 0.3237222'/>
               <ImageTexture DEF='_92'
                   url='"images/GrampsAnimations.png"'/>
             </Appearance>
@@ -942,7 +942,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9731619 0.1834349 0.4219321'/>
+                  diffuseColor='0.2938255 0.4166267 0.5824745'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -955,7 +955,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.5807608 0.1775959 0.3657878'/>
+                  diffuseColor='0.3842644 0.3877991 0.225438'/>
               <ImageTexture DEF='_96'
                   url='"images/GrampsBox.png"'/>
             </Appearance>
@@ -981,7 +981,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.5161035 0.7151287 0.9024542'/>
+                  diffuseColor='0.228195 0.6957018 0.9944754'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -994,7 +994,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9379304 0.8564804 0.9405515'/>
+                  diffuseColor='0.7810105 0.1088871 0.9985418'/>
               <ImageTexture DEF='_100'
                   url='"images/GrampsBoxAudio.png"'/>
             </Appearance>
@@ -1020,7 +1020,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.111026 0.6656668 0.2039404'/>
+                  diffuseColor='0.923821 0.3610717 0.07542385'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -1033,7 +1033,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9912704 0.3288965 0.4450583'/>
+                  diffuseColor='0.9635026 0.1305089 0.1112045'/>
               <ImageTexture DEF='_104'
                   url='"images/GrampsBoxTimerOnly.png"'/>
             </Appearance>
@@ -1059,7 +1059,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.5580171 0.5675781 0.3630229'/>
+                  diffuseColor='0.6112998 0.7642295 0.6071092'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -1072,7 +1072,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.8686671 0.4169047 0.1267859'/>
+                  diffuseColor='0.7787131 0.6202974 0.1730352'/>
               <ImageTexture DEF='_108'
                   url='"images/Leif.png"'/>
             </Appearance>
@@ -1098,7 +1098,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.6019209 0.2774205 0.1039734'/>
+                  diffuseColor='0.7316594 0.4555422 0.04998214'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -1111,7 +1111,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.8128545 0.791283 0.896735'/>
+                  diffuseColor='0.48131 0.6282581 0.2790579'/>
               <ImageTexture DEF='_112'
                   url='"images/Lily.png"'/>
             </Appearance>
@@ -1137,7 +1137,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.5111223 0.4360166 0.5681873'/>
+                  diffuseColor='0.1477539 0.2312224 0.2248586'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -1150,7 +1150,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.6337757 0.4266241 0.1022823'/>
+                  diffuseColor='0.1270057 0.8372619 0.4507484'/>
               <ImageTexture DEF='_116'
                   url='"images/Tufani.png"'/>
             </Appearance>
@@ -1176,7 +1176,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.7206931 0.5284561 0.9476864'/>
+                  diffuseColor='0.6248126 0.6269289 0.5829627'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -1189,7 +1189,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.4897661 0.2336988 0.4724408'/>
+                  diffuseColor='0.1673579 0.9045365 0.4856397'/>
               <ImageTexture DEF='_120'
                   url='"images/WSAuthorsAllTitleBox.png"'/>
             </Appearance>
@@ -1215,7 +1215,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9767685 0.7660626 0.4389839'/>
+                  diffuseColor='0.573585 0.895435 0.950418'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -1228,7 +1228,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.7517938 0.09066853 0.2757703'/>
+                  diffuseColor='0.9334073 0.5663145 0.5257652'/>
               <ImageTexture DEF='_124'
                   url='"images/WSDedicationAllTitleBox.png"'/>
             </Appearance>
@@ -1254,7 +1254,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.3247755 0.1007833 0.6124962'/>
+                  diffuseColor='0.8730087 0.09054801 0.0913371'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -1267,7 +1267,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.1798417 0.3437568 0.3131477'/>
+                  diffuseColor='0.3384323 0.1939624 0.3432504'/>
               <ImageTexture DEF='_128'
                   url='"images/WSMusicCreditAllTitleBox.png"'/>
             </Appearance>
@@ -1293,7 +1293,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.2626471 0.6678049 0.9985417'/>
+                  diffuseColor='0.7406353 0.9703644 0.3096973'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -1306,7 +1306,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9240996 0.7833616 0.3378411'/>
+                  diffuseColor='0.9346915 0.1910557 0.1837283'/>
               <ImageTexture DEF='_132'
                   url='"images/WSThanksAllTitleBox.png"'/>
             </Appearance>
@@ -1332,7 +1332,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.642329 0.366071 0.1295558'/>
+                  diffuseColor='0.2497031 0.7995481 0.7977189'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -1345,7 +1345,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9860466 0.6143571 0.9801703'/>
+                  diffuseColor='0.5703268 0.9733737 0.6443484'/>
               <ImageTexture DEF='_136'
                   url='"images/WinterAndSpringTitleBox.png"'/>
             </Appearance>
@@ -1371,7 +1371,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9695324 0.09882401 0.4734821'/>
+                  diffuseColor='0.7470708 0.9107052 0.2951561'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -1384,7 +1384,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.2604616 0.5645626 0.2009824'/>
+                  diffuseColor='0.6543945 0.1496262 0.5797752'/>
               <ImageTexture DEF='_140'
                   url='"images/cycleTimeStart.png"'/>
             </Appearance>
