@@ -5,5 +5,5 @@ npm install --package-lock-only
 npm audit
 npm ci
 npm run hexagons
-npm start
-echo Ctrl-Click the link
+echo Ctrl-Click the link http://127.0.0.1:3000
+bash app.sh
