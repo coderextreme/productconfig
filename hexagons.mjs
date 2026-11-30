@@ -1,4 +1,5 @@
 "use strict";
+
 let fs = null;
 let path = null;
 
@@ -29,8 +30,10 @@ function readNestedFileSystem(dirPath, ext) {
 
 function generateShapes(targetDirectory, targetExtension) {
     let shapeContainer = Browser.currentScene.getNamedNode('shapeContainer');
-    let files = readNestedFileSystem(targetDirectory, targetExtension);
+    const files = readNestedFileSystem(targetDirectory, targetExtension);
 
+    const onaside = Math.round(Math.sqrt(files.length + 1));
+    const scale = onaside * 0.3;
     for (let i = 0; i < files.length; i++) {
     // for (let i = 0; i < 10; i++) {
 	let file = files[i].replaceAll('\\','/');
@@ -73,15 +76,16 @@ function generateShapes(targetDirectory, targetExtension) {
 	*/
 
 	let transform = Browser.currentScene.createNode('Transform');
-	transform.translation.x = (i % 13 - 5)*5;
-	transform.translation.y = (i / 13 - 5)*5;
-	if (transform.translation.x % 2 == 0) {
-		transform.translation.y -= (0.43)*5;
+	transform.translation.x = (i % onaside) * onaside;
+	if (i % 2) {
+		transform.translation.y = Math.floor(i / onaside) * onaside - onaside * 0.5;
+	} else {
+		transform.translation.y = Math.floor(i / onaside) * onaside;
 	}
 	transform.translation.z = 0;
-	transform.scale.x = 0.28*5;
-	transform.scale.y = 0.28*5;
-	transform.scale.z = 0.28*5;
+	transform.scale.x = scale;
+	transform.scale.y = scale;
+	transform.scale.z = scale;
 	// transform.rotation = new SFRotation(1, 0, 0, Math.PI / 2);
 	/*
 	transform.translation.x = Math.random() * 20 - 10;
