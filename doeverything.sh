@@ -6,3 +6,4 @@ npm audit
 npm ci
 npm run hexagons
 npm start
+echo Ctrl-Click the link

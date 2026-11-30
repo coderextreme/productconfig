@@ -144,7 +144,7 @@ async function generateShapes(targetDirectory, targetExtension) {
 	}
     }
     let xml = x3dscene.toXMLString();
-    await writeFile("ContactsApp.x3d", xml);
+    await writeFile("BrowseScenes.x3d", xml);
 }
 
 async function initialize() {

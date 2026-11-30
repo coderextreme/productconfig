@@ -17,7 +17,7 @@ bash doeverything.sh
 ```
 or
 ```
-npx sunrize ContactsApp.x3d
+npx sunrize BrowseScenes.x3d
 ```
 ISSUES: There are a couple of pecularities:
 
