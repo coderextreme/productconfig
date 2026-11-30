@@ -1,82 +1,91 @@
 "use strict";
 
-let fs = null;
-let path = null;
+import X3D from "x_ite-node";
+import { stat, writeFile, readdir } from 'node:fs/promises';
+import path from 'node:path';
+
+let canvas  = X3D.createBrowser();
+let Browser = canvas.browser;
 
 function getRandomColor() {
-    return new SFColor(Math.random(), Math.random(), Math.random());
+    return new X3D.SFColor(Math.random(), Math.random(), Math.random());
 }
 
-function readNestedFileSystem(dirPath, ext) {
-  let files = fs.readdirSync(dirPath);
+async function readNestedFileSystem(dirPath, ext, level) {
+  let files = await readdir(dirPath);
   let result = [];
 
-  files.forEach(file => {
+  for(const file of files) {
     let filePath = path.join(dirPath, file);
-    let stat = fs.statSync(filePath);
+    let stats = await stat(filePath);
 
-    if (stat.isDirectory()) {
-      result.push(...readNestedFileSystem(filePath, ext));
+    if (stats.isDirectory()) {
+      if (level <= 1) {
+	console.log("level", level, filePath);
+      	result.push(...await readNestedFileSystem(filePath, ext, level+1));
+      }
     } else {
+      // console.log("file", file);
       let fileExt = path.extname(file);
       if (fileExt.toLowerCase() === ext) {
       	result.push(filePath);
       }
     }
-  });
+  };
 
   return result;
 }
 
-function generateShapes(targetDirectory, targetExtension) {
-    let shapeContainer = Browser.currentScene.getNamedNode('shapeContainer');
-    const files = readNestedFileSystem(targetDirectory, targetExtension);
+async function generateShapes(targetDirectory, targetExtension) {
+    let x3dscene   = await Browser.createX3DFromURL(new X3D.MFString(["file:///home/yottzumm/productconfig/hexagons.x3d"]));
+    let shapeContainer = x3dscene.getNamedNode('shapeContainer');
+    const files = await readNestedFileSystem(targetDirectory, targetExtension, 0);
+    // console.log("Files", files);
+    console.log("Files", files.length);
 
     const onaside = Math.round(Math.sqrt(files.length + 1));
     const scale = onaside * 0.31;
     for (let i = 0; i < files.length; i++) {
-    // for (let i = 0; i < 10; i++) {
 	let file = files[i].replaceAll('\\','/');
 	let scene_name = file.replace(/^.*\//, "").replace(/[?].*$/, "");
 	let url = file.replace(/^.*\//, "").replace(/[?].*$/, "").replace(targetExtension, ".png");
 	url = "images/"+url;
 
-	let shape = Browser.currentScene.createNode('Shape');
+	let shape = x3dscene.createNode('Shape');
 
-	let geometry = Browser.currentScene.createNode('IndexedFaceSet');
+	let geometry = x3dscene.createNode('IndexedFaceSet');
 	geometry.solid = false;
-	geometry.coordIndex = new MFInt32(0, 1, 2, 3, 4, 5, -1);
+	geometry.coordIndex = new X3D.MFInt32(0, 1, 2, 3, 4, 5, -1);
 	geometry.creaseAngle = 3.14;
 
-	let coordinate = Browser.currentScene.createNode('Coordinate');
-	coordinate.point = new MFFloat(-2, 0, -0.01, -1, 1.732, -0.01, 1, 1.732, -0.01, 2, 0, -0.01, 1, -1.732, -0.01, -1, -1.732, -0.01);
+	let coordinate = x3dscene.createNode('Coordinate');
+	coordinate.point = new X3D.MFFloat(-2, 0, -0.01, -1, 1.732, -0.01, 1, 1.732, -0.01, 2, 0, -0.01, 1, -1.732, -0.01, -1, -1.732, -0.01);
 
 	geometry.coord = coordinate;
-	let appearance = Browser.currentScene.createNode('Appearance');
-	let material = Browser.currentScene.createNode('Material');
+	let appearance = x3dscene.createNode('Appearance');
+	let material = x3dscene.createNode('Material');
 	material.diffuseColor = getRandomColor();
 	appearance.material = material;
 	shape.geometry = geometry;
 	shape.appearance = appearance;
 
-	let rectshape = Browser.currentScene.createNode('Shape');
-	let rectgeometry = Browser.currentScene.createNode('Rectangle2D');
-	rectgeometry.size = new SFVec2f(2.5, 2.5);
-	let rectappearance = Browser.currentScene.createNode('Appearance');
-	let rectmaterial = Browser.currentScene.createNode('Material');
+	let rectshape = x3dscene.createNode('Shape');
+	let rectgeometry = x3dscene.createNode('Rectangle2D');
+	rectgeometry.size = new X3D.SFVec2f(2.5, 2.5);
+	let rectappearance = x3dscene.createNode('Appearance');
+	let rectmaterial = x3dscene.createNode('Material');
 	rectmaterial.diffuseColor = getRandomColor();
 	rectappearance.material = rectmaterial;
 	rectshape.geometry = rectgeometry;
 	rectshape.appearance = rectappearance;
 
-	/*
-	let inline = Browser.currentScene.createNode('Inline');
+	let inline = x3dscene.createNode('Inline');
 	inline.global = true;
+	inline.load = false;
 	inline.url = [file];
-	inline.bboxSize = new SFVec3f(2, 2, 2);
-	*/
+	inline.bboxSize = new X3D.SFVec3f(2, 2, 2);
 
-	let transform = Browser.currentScene.createNode('Transform');
+	let transform = x3dscene.createNode('Transform');
 	transform.translation.x = (i % onaside - onaside * 0.5) * onaside;
 	let y_offset =  Math.floor(i / onaside - onaside * 0.5) * onaside;
 	if (i % 2) {
@@ -88,51 +97,61 @@ function generateShapes(targetDirectory, targetExtension) {
 	transform.scale.x = scale;
 	transform.scale.y = scale;
 	transform.scale.z = scale;
-	// transform.rotation = new SFRotation(1, 0, 0, Math.PI / 2);
+	// transform.rotation = new X3D.SFRotation(1, 0, 0, Math.PI / 2);
 	/*
 	transform.translation.x = Math.random() * 20 - 10;
 	transform.translation.y = Math.random() * 20 - 10;
 	transform.translation.z = Math.random() * 20 - 10;
 	*/
-	let anchor = Browser.currentScene.createNode('Anchor');
-	console.log(file);
+	let anchor = x3dscene.createNode('Anchor');
 	anchor.url = [file];
+	anchor.load = true;
 	anchor.parameter = ["target=_self"];
 	anchor.children.push(shape);
 
-	let imageTexture = Browser.currentScene.createNode('ImageTexture');
-	console.log(url);
+	let imageTexture = x3dscene.createNode('ImageTexture');
+	// console.log(url);
 	imageTexture.url = [url];
+	imageTexture.load = false;
 	rectappearance.texture = imageTexture;
 	anchor.children.push(rectshape);
+	anchor.children.push(inline);
 
-	// anchor.children.push(inline);
+	let booleanTrigger = x3dscene.createNode('BooleanTrigger');
 
-	let touchSensor = Browser.currentScene.createNode('TouchSensor');
+	let touchSensor = x3dscene.createNode('TouchSensor');
 	touchSensor.description = scene_name;
 	transform.children.push(touchSensor);
+	transform.children.push(booleanTrigger);
 	transform.children.push(anchor);
+
+	await Browser.addRoute(touchSensor, "isActive", imageTexture, "set_load");
+	await Browser.addRoute(touchSensor, "isActive", anchor, "set_load");
+	await Browser.addRoute(touchSensor, "isActive", inline, "set_load");
+	    /*
+	await Browser.addRoute(touchSensor, "touchTime", booleanTrigger, "set_triggerTime");
+	await Browser.addRoute(booleanTrigger, "triggerTrue", imageTexture, "set_load");
+	await Browser.addRoute(booleanTrigger, "triggerTrue", anchor, "set_load");
+	await Browser.addRoute(booleanTrigger, "triggerTrue", inline, "set_load");
+	*/
+
 
 	shapeContainer.children.push(transform);
 
-	// remove Script node
-	const scene = Browser.currentScene;
-	const nodeToRemove = scene.getNamedNode("ScriptDEF");
-	const index = scene.rootNodes.indexOf(nodeToRemove);
-	if (index !== -1) {
-    		scene.rootNodes.splice(index, 1);
-	}
 
-	let xml = Browser.currentScene.toXMLString();
-	console.log(xml);
-	fs.writeFileSync("ContactsApp.x3d", xml);
+	if (i % 50 == 0) {
+    		console.log("Batch", i);
+	}
     }
+    let xml = x3dscene.toXMLString();
+    await writeFile("ContactsApp.x3d", xml);
 }
 
 async function initialize() {
-    fs = await import('fs');
-    path = await import('path');
-    let targetDirectory = '/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/';
+
+    let targetDirectory = '/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring';
     let targetExtension = '.x3d';
     generateShapes(targetDirectory, targetExtension);
 }
+
+initialize();
