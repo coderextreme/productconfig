@@ -33,10 +33,11 @@ function generateShapes(targetDirectory, targetExtension) {
     const files = readNestedFileSystem(targetDirectory, targetExtension);
 
     const onaside = Math.round(Math.sqrt(files.length + 1));
-    const scale = onaside * 0.3;
+    const scale = onaside * 0.31;
     for (let i = 0; i < files.length; i++) {
     // for (let i = 0; i < 10; i++) {
 	let file = files[i].replaceAll('\\','/');
+	let scene_name = file.replace(/^.*\//, "").replace(/[?].*$/, "");
 	let url = file.replace(/^.*\//, "").replace(/[?].*$/, "").replace(targetExtension, ".png");
 	url = "images/"+url;
 
@@ -76,11 +77,12 @@ function generateShapes(targetDirectory, targetExtension) {
 	*/
 
 	let transform = Browser.currentScene.createNode('Transform');
-	transform.translation.x = (i % onaside) * onaside;
+	transform.translation.x = (i % onaside - onaside * 0.5) * onaside;
+	let y_offset =  Math.floor(i / onaside - onaside * 0.5) * onaside;
 	if (i % 2) {
-		transform.translation.y = Math.floor(i / onaside) * onaside - onaside * 0.5;
+		transform.translation.y = y_offset - onaside * 0.5;
 	} else {
-		transform.translation.y = Math.floor(i / onaside) * onaside;
+		transform.translation.y = y_offset;
 	}
 	transform.translation.z = 0;
 	transform.scale.x = scale;
@@ -106,6 +108,9 @@ function generateShapes(targetDirectory, targetExtension) {
 
 	// anchor.children.push(inline);
 
+	let touchSensor = Browser.currentScene.createNode('TouchSensor');
+	touchSensor.description = scene_name;
+	transform.children.push(touchSensor);
 	transform.children.push(anchor);
 
 	shapeContainer.children.push(transform);
