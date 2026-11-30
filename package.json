@@ -1,7 +1,7 @@
 {
   "type": "module",
   "scripts": {
-    "start": "node app.js",
+    "start": "bash app.sh",
     "hexagons": "node hexagons.mjs",
     "images": "bash createimages.sh"
   },
