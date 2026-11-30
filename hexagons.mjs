@@ -82,7 +82,7 @@ async function generateShapes(targetDirectory, targetExtension) {
 	let inline = x3dscene.createNode('Inline');
 	inline.global = true;
 	inline.load = false;
-	inline.url = [file];
+	inline.url = [file, file.replace(/.*www.web3d.org/,"https://www.web3d.org")];
 	inline.bboxSize = new X3D.SFVec3f(2, 2, 2);
 
 	let transform = x3dscene.createNode('Transform');
@@ -104,7 +104,7 @@ async function generateShapes(targetDirectory, targetExtension) {
 	transform.translation.z = Math.random() * 20 - 10;
 	*/
 	let anchor = x3dscene.createNode('Anchor');
-	anchor.url = [file];
+	anchor.url = [file, file.replace(/.*www.web3d.org/,"https://www.web3d.org")];
 	anchor.load = true;
 	anchor.parameter = ["target=_self"];
 	anchor.children.push(shape);
