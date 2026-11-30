@@ -30,19 +30,19 @@
     </EnvironmentLight>
     <Viewpoint DEF='Front_View'
         description='Front View'
-        position='0 1.5 25'/>
+        position='0 -15 15'/>
     <Transform DEF='shapeContainer'
         rotation='1 0 0 0.385'>
       <Transform
-          translation='-5 -5 0'
-          scale='0.28 0.28 0.28'>
+          translation='-25 -25 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/AllCharactersMainStage.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.167448 0.5128733 0.3735642'/>
+                  diffuseColor='0.2790894 0.1821953 0.2150782'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -55,7 +55,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.02530122 0.7647647 0.7482773'/>
+                  diffuseColor='0.7381042 0.4484803 0.5831156'/>
               <ImageTexture
                   url='"images/AllCharactersMainStage.png"'/>
             </Appearance>
@@ -65,15 +65,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='-4 -5.353077 0'
-          scale='0.28 0.28 0.28'>
+          translation='-20 -26.76538 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/Bushes.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.6064616 0.5877236 0.9296201'/>
+                  diffuseColor='0.4180025 0.6331391 0.3953985'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -86,7 +86,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9348676 0.3586583 0.6237109'/>
+                  diffuseColor='0.7207551 0.5639644 0.9517077'/>
               <ImageTexture
                   url='"images/Bushes.png"'/>
             </Appearance>
@@ -96,15 +96,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='-3 -4.846154 0'
-          scale='0.28 0.28 0.28'>
+          translation='-15 -24.23077 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/Cane.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.7665135 0.6620185 0.2523504'/>
+                  diffuseColor='0.7434425 0.7458317 0.3592974'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -117,7 +117,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.6015618 0.6627115 0.9431507'/>
+                  diffuseColor='0.7823189 0.7503535 0.6335037'/>
               <ImageTexture
                   url='"images/Cane.png"'/>
             </Appearance>
@@ -127,15 +127,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='-2 -5.199231 0'
-          scale='0.28 0.28 0.28'>
+          translation='-10 -25.99615 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/Flower.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.1671951 0.8160403 0.5036101'/>
+                  diffuseColor='0.3843757 0.9927912 0.7322494'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -148,7 +148,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.5695469 0.38735 0.674559'/>
+                  diffuseColor='0.6096359 0.4356174 0.2018729'/>
               <ImageTexture
                   url='"images/Flower.png"'/>
             </Appearance>
@@ -158,15 +158,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='-1 -4.692308 0'
-          scale='0.28 0.28 0.28'>
+          translation='-5 -23.46154 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/FlowerGardens.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9997121 0.175841 0.5044553'/>
+                  diffuseColor='0.8330377 0.4852567 0.1190532'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -179,7 +179,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.3141559 0.8248246 0.08593129'/>
+                  diffuseColor='0.7361919 0.3537846 0.1032432'/>
               <ImageTexture
                   url='"images/FlowerGardens.png"'/>
             </Appearance>
@@ -189,15 +189,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='0 -5.045385 0'
-          scale='0.28 0.28 0.28'>
+          translation='0 -25.22692 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/FlowerSet.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.2850591 0.270574 0.4091224'/>
+                  diffuseColor='0.7478449 0.1335521 0.3117287'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -210,7 +210,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.950315 0.8633154 0.8423699'/>
+                  diffuseColor='0.7529618 0.05129457 0.4739563'/>
               <ImageTexture
                   url='"images/FlowerSet.png"'/>
             </Appearance>
@@ -220,15 +220,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='1 -4.538462 0'
-          scale='0.28 0.28 0.28'>
+          translation='5 -22.69231 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/Gramps11ConversionCastle.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.7237906 0.6844591 0.5726287'/>
+                  diffuseColor='0.3565458 0.3721761 0.09686767'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -241,7 +241,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.1810787 0.03422835 0.2234498'/>
+                  diffuseColor='0.9088912 0.6845367 0.06863181'/>
               <ImageTexture
                   url='"images/Gramps11ConversionCastle.png"'/>
             </Appearance>
@@ -251,15 +251,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='2 -4.891538 0'
-          scale='0.28 0.28 0.28'>
+          translation='10 -24.45769 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/Gramps11ConversionSunrize.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.3928479 0.454996 0.9255554'/>
+                  diffuseColor='0.06020982 0.7627651 0.3095857'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -272,7 +272,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.8522891 0.1719272 0.9672223'/>
+                  diffuseColor='0.5268218 0.1337928 0.1550307'/>
               <ImageTexture
                   url='"images/Gramps11ConversionSunrize.png"'/>
             </Appearance>
@@ -282,15 +282,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='3 -4.384615 0'
-          scale='0.28 0.28 0.28'>
+          translation='15 -21.92308 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/GrampsModified.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.2149498 0.9970498 0.115668'/>
+                  diffuseColor='0.1097244 0.4360496 0.6832604'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -303,7 +303,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9564997 0.4301079 0.667178'/>
+                  diffuseColor='0.2682598 0.4169205 0.7596978'/>
               <ImageTexture
                   url='"images/GrampsModified.png"'/>
             </Appearance>
@@ -313,15 +313,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='4 -4.737692 0'
-          scale='0.28 0.28 0.28'>
+          translation='20 -23.68846 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/LeifAnimated.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9276253 0.6568919 0.5693347'/>
+                  diffuseColor='0.839161 0.09605464 0.9135336'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -334,7 +334,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.2064995 0.0970562 0.4934935'/>
+                  diffuseColor='0.6081416 0.1860013 0.963792'/>
               <ImageTexture
                   url='"images/LeifAnimated.png"'/>
             </Appearance>
@@ -344,15 +344,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='5 -4.230769 0'
-          scale='0.28 0.28 0.28'>
+          translation='25 -21.15385 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/LilyAnimated.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.008153971 0.5574356 0.07600176'/>
+                  diffuseColor='0.1786098 0.4531631 0.5260559'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -365,7 +365,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9392817 0.3010287 0.497113'/>
+                  diffuseColor='0.5571146 0.2384151 0.4745941'/>
               <ImageTexture
                   url='"images/LilyAnimated.png"'/>
             </Appearance>
@@ -375,15 +375,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='6 -4.583846 0'
-          scale='0.28 0.28 0.28'>
+          translation='30 -22.91923 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/PathMeshTopSurface.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.5523251 0.2505334 0.5858882'/>
+                  diffuseColor='0.6832398 0.7935428 0.2819234'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -396,7 +396,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9384564 0.8550526 0.5402892'/>
+                  diffuseColor='0.7656926 0.3474175 0.4898559'/>
               <ImageTexture
                   url='"images/PathMeshTopSurface.png"'/>
             </Appearance>
@@ -406,15 +406,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='7 -4.076923 0'
-          scale='0.28 0.28 0.28'>
+          translation='35 -20.38462 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/Pathway.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.8677318 0.7702882 0.8170508'/>
+                  diffuseColor='0.1889477 0.5197419 0.7962342'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -427,7 +427,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.8842449 0.2040463 0.4014847'/>
+                  diffuseColor='0.4012078 0.9352769 0.3698084'/>
               <ImageTexture
                   url='"images/Pathway.png"'/>
             </Appearance>
@@ -437,15 +437,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='-5 -4 0'
-          scale='0.28 0.28 0.28'>
+          translation='-25 -20 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/TestCycleTimeStart.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.6293233 0.08099192 0.9063703'/>
+                  diffuseColor='0.3702929 0.7082577 0.2156666'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -458,7 +458,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.3325853 0.20629 0.2773482'/>
+                  diffuseColor='0.1300142 0.007044061 0.4768113'/>
               <ImageTexture
                   url='"images/TestCycleTimeStart.png"'/>
             </Appearance>
@@ -468,15 +468,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='-4 -4.353077 0'
-          scale='0.28 0.28 0.28'>
+          translation='-20 -21.76538 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/TufaniAnimated.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.3521207 0.8244609 0.6307626'/>
+                  diffuseColor='0.5531201 0.7360168 0.7778054'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -489,7 +489,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9607196 0.2672728 0.8426472'/>
+                  diffuseColor='0.745257 0.2677407 0.6545371'/>
               <ImageTexture
                   url='"images/TufaniAnimated.png"'/>
             </Appearance>
@@ -499,15 +499,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='-3 -3.846154 0'
-          scale='0.28 0.28 0.28'>
+          translation='-15 -19.23077 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/0WSMainStage08c.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.2235758 0.1269828 0.1071524'/>
+                  diffuseColor='0.5059426 0.9603752 0.4708095'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -520,7 +520,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.4373344 0.8131463 0.3058869'/>
+                  diffuseColor='0.0956632 0.5971135 0.4588343'/>
               <ImageTexture
                   url='"images/0WSMainStage08c.png"'/>
             </Appearance>
@@ -530,15 +530,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='-2 -4.199231 0'
-          scale='0.28 0.28 0.28'>
+          translation='-10 -20.99615 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/0WSMainStage09g.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.4540481 0.2844927 0.09735463'/>
+                  diffuseColor='0.8886531 0.2367292 0.5982384'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -551,7 +551,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.7473966 0.3289755 0.1149438'/>
+                  diffuseColor='0.2179197 0.7027035 0.7903855'/>
               <ImageTexture
                   url='"images/0WSMainStage09g.png"'/>
             </Appearance>
@@ -561,15 +561,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='-1 -3.692308 0'
-          scale='0.28 0.28 0.28'>
+          translation='-5 -18.46154 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/CaneFit.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.02383862 0.4291225 0.7270829'/>
+                  diffuseColor='0.7491851 0.2590342 0.9710551'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -582,7 +582,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.3386499 0.06187647 0.7504351'/>
+                  diffuseColor='0.07539411 0.4325306 0.4673381'/>
               <ImageTexture
                   url='"images/CaneFit.png"'/>
             </Appearance>
@@ -592,15 +592,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='0 -4.045385 0'
-          scale='0.28 0.28 0.28'>
+          translation='0 -20.22692 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/FlowerGardens.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.7210103 0.9936845 0.9063913'/>
+                  diffuseColor='0.5549596 0.358949 0.84753'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -613,7 +613,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.6978795 0.7448714 0.2831598'/>
+                  diffuseColor='0.01129142 0.4304192 0.2325436'/>
               <ImageTexture
                   url='"images/FlowerGardens.png"'/>
             </Appearance>
@@ -623,15 +623,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='1 -3.538462 0'
-          scale='0.28 0.28 0.28'>
+          translation='5 -17.69231 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/FlowerSet.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9621245 0.2237988 0.3871072'/>
+                  diffuseColor='0.6965362 0.255929 0.572148'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -644,7 +644,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.4174443 0.8737237 0.2354242'/>
+                  diffuseColor='0.1695095 0.584241 0.2261821'/>
               <ImageTexture
                   url='"images/FlowerSet.png"'/>
             </Appearance>
@@ -654,15 +654,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='2 -3.891538 0'
-          scale='0.28 0.28 0.28'>
+          translation='10 -19.45769 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/GrKidsBox.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.8509113 0.930116 0.9357581'/>
+                  diffuseColor='0.9465446 0.5682601 0.6492457'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -675,7 +675,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.2161663 0.1005329 0.9111423'/>
+                  diffuseColor='0.5354591 0.8595791 0.210962'/>
               <ImageTexture
                   url='"images/GrKidsBox.png"'/>
             </Appearance>
@@ -685,15 +685,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='3 -3.384615 0'
-          scale='0.28 0.28 0.28'>
+          translation='15 -16.92308 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/Gramps11.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.6716247 0.7473315 0.8207897'/>
+                  diffuseColor='0.5065013 0.5127134 0.3992429'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -706,7 +706,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.09893763 0.5018431 0.4107747'/>
+                  diffuseColor='0.5816187 0.1683398 0.6307325'/>
               <ImageTexture
                   url='"images/Gramps11.png"'/>
             </Appearance>
@@ -716,15 +716,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='4 -3.737692 0'
-          scale='0.28 0.28 0.28'>
+          translation='20 -18.68846 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/GrampsAnimations.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.5513977 0.6955767 0.4274758'/>
+                  diffuseColor='0.1648445 0.008860551 0.2904213'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -737,7 +737,7 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.4502604 0.5967953 0.4759849'/>
+                  diffuseColor='0.9694475 0.2350525 0.9522043'/>
               <ImageTexture
                   url='"images/GrampsAnimations.png"'/>
             </Appearance>
@@ -747,15 +747,15 @@
         </Anchor>
       </Transform>
       <Transform
-          translation='5 -3.230769 0'
-          scale='0.28 0.28 0.28'>
+          translation='25 -16.15385 0'
+          scale='1.4 1.4 1.4'>
         <Anchor
             url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/GrampsBox.x3d"'
             parameter='"target=_self"'>
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.7075162 0.3381357 0.4626816'/>
+                  diffuseColor='0.1919714 0.7594389 0.5020684'/>
             </Appearance>
             <IndexedFaceSet
                 solid='false'
@@ -768,9 +768,350 @@
           <Shape>
             <Appearance>
               <Material
-                  diffuseColor='0.9541569 0.8867996 0.001362873'/>
+                  diffuseColor='0.381909 0.6801785 0.2718083'/>
               <ImageTexture
                   url='"images/GrampsBox.png"'/>
+            </Appearance>
+            <Rectangle2D
+                size='2.5 2.5'/>
+          </Shape>
+        </Anchor>
+      </Transform>
+      <Transform
+          translation='30 -17.91923 0'
+          scale='1.4 1.4 1.4'>
+        <Anchor
+            url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/GrampsBoxAudio.x3d"'
+            parameter='"target=_self"'>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.6087366 0.7131237 0.8899631'/>
+            </Appearance>
+            <IndexedFaceSet
+                solid='false'
+                creaseAngle='3.14'
+                coordIndex='0, 1, 2, 3, 4, 5, -1'>
+              <Coordinate
+                  point='-2 0 -0.01, -1 1.732 -0.01, 1 1.732 -0.01, 2 0 -0.01, 1 -1.732 -0.01, -1 -1.732 -0.01'/>
+            </IndexedFaceSet>
+          </Shape>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.5655715 0.2854239 0.1713733'/>
+              <ImageTexture
+                  url='"images/GrampsBoxAudio.png"'/>
+            </Appearance>
+            <Rectangle2D
+                size='2.5 2.5'/>
+          </Shape>
+        </Anchor>
+      </Transform>
+      <Transform
+          translation='35 -15.38462 0'
+          scale='1.4 1.4 1.4'>
+        <Anchor
+            url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/GrampsBoxTimerOnly.x3d"'
+            parameter='"target=_self"'>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.2743585 0.5288389 0.00649681'/>
+            </Appearance>
+            <IndexedFaceSet
+                solid='false'
+                creaseAngle='3.14'
+                coordIndex='0, 1, 2, 3, 4, 5, -1'>
+              <Coordinate
+                  point='-2 0 -0.01, -1 1.732 -0.01, 1 1.732 -0.01, 2 0 -0.01, 1 -1.732 -0.01, -1 -1.732 -0.01'/>
+            </IndexedFaceSet>
+          </Shape>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.9817049 0.776289 0.9080592'/>
+              <ImageTexture
+                  url='"images/GrampsBoxTimerOnly.png"'/>
+            </Appearance>
+            <Rectangle2D
+                size='2.5 2.5'/>
+          </Shape>
+        </Anchor>
+      </Transform>
+      <Transform
+          translation='-25 -15 0'
+          scale='1.4 1.4 1.4'>
+        <Anchor
+            url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/Leif.x3d"'
+            parameter='"target=_self"'>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.4692464 0.4568848 0.4730291'/>
+            </Appearance>
+            <IndexedFaceSet
+                solid='false'
+                creaseAngle='3.14'
+                coordIndex='0, 1, 2, 3, 4, 5, -1'>
+              <Coordinate
+                  point='-2 0 -0.01, -1 1.732 -0.01, 1 1.732 -0.01, 2 0 -0.01, 1 -1.732 -0.01, -1 -1.732 -0.01'/>
+            </IndexedFaceSet>
+          </Shape>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.6651982 0.2929856 0.3469912'/>
+              <ImageTexture
+                  url='"images/Leif.png"'/>
+            </Appearance>
+            <Rectangle2D
+                size='2.5 2.5'/>
+          </Shape>
+        </Anchor>
+      </Transform>
+      <Transform
+          translation='-20 -16.76538 0'
+          scale='1.4 1.4 1.4'>
+        <Anchor
+            url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/Lily.x3d"'
+            parameter='"target=_self"'>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.2175488 0.7790678 0.08134295'/>
+            </Appearance>
+            <IndexedFaceSet
+                solid='false'
+                creaseAngle='3.14'
+                coordIndex='0, 1, 2, 3, 4, 5, -1'>
+              <Coordinate
+                  point='-2 0 -0.01, -1 1.732 -0.01, 1 1.732 -0.01, 2 0 -0.01, 1 -1.732 -0.01, -1 -1.732 -0.01'/>
+            </IndexedFaceSet>
+          </Shape>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.7107838 0.4775257 0.1037612'/>
+              <ImageTexture
+                  url='"images/Lily.png"'/>
+            </Appearance>
+            <Rectangle2D
+                size='2.5 2.5'/>
+          </Shape>
+        </Anchor>
+      </Transform>
+      <Transform
+          translation='-15 -14.23077 0'
+          scale='1.4 1.4 1.4'>
+        <Anchor
+            url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/Tufani.x3d"'
+            parameter='"target=_self"'>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.3411826 0.06298687 0.6606786'/>
+            </Appearance>
+            <IndexedFaceSet
+                solid='false'
+                creaseAngle='3.14'
+                coordIndex='0, 1, 2, 3, 4, 5, -1'>
+              <Coordinate
+                  point='-2 0 -0.01, -1 1.732 -0.01, 1 1.732 -0.01, 2 0 -0.01, 1 -1.732 -0.01, -1 -1.732 -0.01'/>
+            </IndexedFaceSet>
+          </Shape>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.7943834 0.03954515 0.83186'/>
+              <ImageTexture
+                  url='"images/Tufani.png"'/>
+            </Appearance>
+            <Rectangle2D
+                size='2.5 2.5'/>
+          </Shape>
+        </Anchor>
+      </Transform>
+      <Transform
+          translation='-10 -15.99615 0'
+          scale='1.4 1.4 1.4'>
+        <Anchor
+            url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/WSAuthorsAllTitleBox.x3d"'
+            parameter='"target=_self"'>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.4542714 0.4334349 0.1797441'/>
+            </Appearance>
+            <IndexedFaceSet
+                solid='false'
+                creaseAngle='3.14'
+                coordIndex='0, 1, 2, 3, 4, 5, -1'>
+              <Coordinate
+                  point='-2 0 -0.01, -1 1.732 -0.01, 1 1.732 -0.01, 2 0 -0.01, 1 -1.732 -0.01, -1 -1.732 -0.01'/>
+            </IndexedFaceSet>
+          </Shape>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.02594157 0.8492667 0.04855494'/>
+              <ImageTexture
+                  url='"images/WSAuthorsAllTitleBox.png"'/>
+            </Appearance>
+            <Rectangle2D
+                size='2.5 2.5'/>
+          </Shape>
+        </Anchor>
+      </Transform>
+      <Transform
+          translation='-5 -13.46154 0'
+          scale='1.4 1.4 1.4'>
+        <Anchor
+            url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/WSDedicationAllTitleBox.x3d"'
+            parameter='"target=_self"'>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.8827848 0.211426 0.4448587'/>
+            </Appearance>
+            <IndexedFaceSet
+                solid='false'
+                creaseAngle='3.14'
+                coordIndex='0, 1, 2, 3, 4, 5, -1'>
+              <Coordinate
+                  point='-2 0 -0.01, -1 1.732 -0.01, 1 1.732 -0.01, 2 0 -0.01, 1 -1.732 -0.01, -1 -1.732 -0.01'/>
+            </IndexedFaceSet>
+          </Shape>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.1522935 0.1510344 0.03208326'/>
+              <ImageTexture
+                  url='"images/WSDedicationAllTitleBox.png"'/>
+            </Appearance>
+            <Rectangle2D
+                size='2.5 2.5'/>
+          </Shape>
+        </Anchor>
+      </Transform>
+      <Transform
+          translation='0 -15.22692 0'
+          scale='1.4 1.4 1.4'>
+        <Anchor
+            url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/WSMusicCreditAllTitleBox.x3d"'
+            parameter='"target=_self"'>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.8009957 0.6206436 0.3823093'/>
+            </Appearance>
+            <IndexedFaceSet
+                solid='false'
+                creaseAngle='3.14'
+                coordIndex='0, 1, 2, 3, 4, 5, -1'>
+              <Coordinate
+                  point='-2 0 -0.01, -1 1.732 -0.01, 1 1.732 -0.01, 2 0 -0.01, 1 -1.732 -0.01, -1 -1.732 -0.01'/>
+            </IndexedFaceSet>
+          </Shape>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.2720499 0.04179188 0.5990601'/>
+              <ImageTexture
+                  url='"images/WSMusicCreditAllTitleBox.png"'/>
+            </Appearance>
+            <Rectangle2D
+                size='2.5 2.5'/>
+          </Shape>
+        </Anchor>
+      </Transform>
+      <Transform
+          translation='5 -12.69231 0'
+          scale='1.4 1.4 1.4'>
+        <Anchor
+            url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/WSThanksAllTitleBox.x3d"'
+            parameter='"target=_self"'>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.8466935 0.9893496 0.8745694'/>
+            </Appearance>
+            <IndexedFaceSet
+                solid='false'
+                creaseAngle='3.14'
+                coordIndex='0, 1, 2, 3, 4, 5, -1'>
+              <Coordinate
+                  point='-2 0 -0.01, -1 1.732 -0.01, 1 1.732 -0.01, 2 0 -0.01, 1 -1.732 -0.01, -1 -1.732 -0.01'/>
+            </IndexedFaceSet>
+          </Shape>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.06540953 0.7868637 0.7609269'/>
+              <ImageTexture
+                  url='"images/WSThanksAllTitleBox.png"'/>
+            </Appearance>
+            <Rectangle2D
+                size='2.5 2.5'/>
+          </Shape>
+        </Anchor>
+      </Transform>
+      <Transform
+          translation='10 -14.45769 0'
+          scale='1.4 1.4 1.4'>
+        <Anchor
+            url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/WinterAndSpringTitleBox.x3d"'
+            parameter='"target=_self"'>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.1579316 0.2241706 0.1962355'/>
+            </Appearance>
+            <IndexedFaceSet
+                solid='false'
+                creaseAngle='3.14'
+                coordIndex='0, 1, 2, 3, 4, 5, -1'>
+              <Coordinate
+                  point='-2 0 -0.01, -1 1.732 -0.01, 1 1.732 -0.01, 2 0 -0.01, 1 -1.732 -0.01, -1 -1.732 -0.01'/>
+            </IndexedFaceSet>
+          </Shape>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.764382 0.7786342 0.718896'/>
+              <ImageTexture
+                  url='"images/WinterAndSpringTitleBox.png"'/>
+            </Appearance>
+            <Rectangle2D
+                size='2.5 2.5'/>
+          </Shape>
+        </Anchor>
+      </Transform>
+      <Transform
+          translation='15 -11.92308 0'
+          scale='1.4 1.4 1.4'>
+        <Anchor
+            url='"/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/originals/cycleTimeStart.x3d"'
+            parameter='"target=_self"'>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.7803968 0.4399759 0.04030932'/>
+            </Appearance>
+            <IndexedFaceSet
+                solid='false'
+                creaseAngle='3.14'
+                coordIndex='0, 1, 2, 3, 4, 5, -1'>
+              <Coordinate
+                  point='-2 0 -0.01, -1 1.732 -0.01, 1 1.732 -0.01, 2 0 -0.01, 1 -1.732 -0.01, -1 -1.732 -0.01'/>
+            </IndexedFaceSet>
+          </Shape>
+          <Shape>
+            <Appearance>
+              <Material
+                  diffuseColor='0.006094033 0.8623511 0.4355181'/>
+              <ImageTexture
+                  url='"images/cycleTimeStart.png"'/>
             </Appearance>
             <Rectangle2D
                 size='2.5 2.5'/>

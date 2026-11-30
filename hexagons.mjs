@@ -73,15 +73,15 @@ function generateShapes(targetDirectory, targetExtension) {
 	*/
 
 	let transform = Browser.currentScene.createNode('Transform');
-	transform.translation.x = i % 13 - 5;
-	transform.translation.y = i / 13 - 5;
+	transform.translation.x = (i % 13 - 5)*5;
+	transform.translation.y = (i / 13 - 5)*5;
 	if (transform.translation.x % 2 == 0) {
-		transform.translation.y -= 0.43;
+		transform.translation.y -= (0.43)*5;
 	}
 	transform.translation.z = 0;
-	transform.scale.x = 0.28;
-	transform.scale.y = 0.28;
-	transform.scale.z = 0.28;
+	transform.scale.x = 0.28*5;
+	transform.scale.y = 0.28*5;
+	transform.scale.z = 0.28*5;
 	// transform.rotation = new SFRotation(1, 0, 0, Math.PI / 2);
 	/*
 	transform.translation.x = Math.random() * 20 - 10;
