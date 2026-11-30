@@ -1,23 +1,23 @@
 "use strict";
-var fs = require('fs');
-var path = require('path');
+let fs = null;
+let path = null;
 
 function getRandomColor() {
     return new SFColor(Math.random(), Math.random(), Math.random());
 }
 
 function readNestedFileSystem(dirPath, ext) {
-  var files = fs.readdirSync(dirPath);
-  var result = [];
+  let files = fs.readdirSync(dirPath);
+  let result = [];
 
   files.forEach(file => {
-    var filePath = path.join(dirPath, file);
-    var stat = fs.statSync(filePath);
+    let filePath = path.join(dirPath, file);
+    let stat = fs.statSync(filePath);
 
     if (stat.isDirectory()) {
       result.push(...readNestedFileSystem(filePath, ext));
     } else {
-      var fileExt = path.extname(file);
+      let fileExt = path.extname(file);
       if (fileExt.toLowerCase() === ext) {
       	result.push(filePath);
       }
@@ -28,51 +28,51 @@ function readNestedFileSystem(dirPath, ext) {
 }
 
 function generateShapes(targetDirectory, targetExtension) {
-    var shapeContainer = Browser.currentScene.getNamedNode('shapeContainer');
-    var files = readNestedFileSystem(targetDirectory, targetExtension);
+    let shapeContainer = Browser.currentScene.getNamedNode('shapeContainer');
+    let files = readNestedFileSystem(targetDirectory, targetExtension);
 
-    for (var i = 0; i < files.length; i++) {
-    // for (var i = 0; i < 10; i++) {
-	var file = files[i].replaceAll('\\','/');
-	var url = file.replace(/^.*\//, "").replace(/[?].*$/, "").replace(targetExtension, ".png");
+    for (let i = 0; i < files.length; i++) {
+    // for (let i = 0; i < 10; i++) {
+	let file = files[i].replaceAll('\\','/');
+	let url = file.replace(/^.*\//, "").replace(/[?].*$/, "").replace(targetExtension, ".png");
 	url = "images/"+url;
 
-	var shape = Browser.currentScene.createNode('Shape');
+	let shape = Browser.currentScene.createNode('Shape');
 
-	var geometry = Browser.currentScene.createNode('IndexedFaceSet');
+	let geometry = Browser.currentScene.createNode('IndexedFaceSet');
 	geometry.solid = false;
 	geometry.coordIndex = new MFInt32(0, 1, 2, 3, 4, 5, -1);
 	geometry.creaseAngle = 3.14;
 
-	var coordinate = Browser.currentScene.createNode('Coordinate');
+	let coordinate = Browser.currentScene.createNode('Coordinate');
 	coordinate.point = new MFFloat(-2, 0, -0.01, -1, 1.732, -0.01, 1, 1.732, -0.01, 2, 0, -0.01, 1, -1.732, -0.01, -1, -1.732, -0.01);
 
 	geometry.coord = coordinate;
-	var appearance = Browser.currentScene.createNode('Appearance');
-	var material = Browser.currentScene.createNode('Material');
+	let appearance = Browser.currentScene.createNode('Appearance');
+	let material = Browser.currentScene.createNode('Material');
 	material.diffuseColor = getRandomColor();
 	appearance.material = material;
 	shape.geometry = geometry;
 	shape.appearance = appearance;
 
-	var rectshape = Browser.currentScene.createNode('Shape');
-	var rectgeometry = Browser.currentScene.createNode('Rectangle2D');
+	let rectshape = Browser.currentScene.createNode('Shape');
+	let rectgeometry = Browser.currentScene.createNode('Rectangle2D');
 	rectgeometry.size = new SFVec2f(2.5, 2.5);
-	var rectappearance = Browser.currentScene.createNode('Appearance');
-	var rectmaterial = Browser.currentScene.createNode('Material');
+	let rectappearance = Browser.currentScene.createNode('Appearance');
+	let rectmaterial = Browser.currentScene.createNode('Material');
 	rectmaterial.diffuseColor = getRandomColor();
 	rectappearance.material = rectmaterial;
 	rectshape.geometry = rectgeometry;
 	rectshape.appearance = rectappearance;
 
 	/*
-	var inline = Browser.currentScene.createNode('Inline');
+	let inline = Browser.currentScene.createNode('Inline');
 	inline.global = true;
 	inline.url = [file];
 	inline.bboxSize = new SFVec3f(2, 2, 2);
 	*/
 
-	var transform = Browser.currentScene.createNode('Transform');
+	let transform = Browser.currentScene.createNode('Transform');
 	transform.translation.x = i % 13 - 5;
 	transform.translation.y = i / 13 - 5;
 	if (transform.translation.x % 2 == 0) {
@@ -88,12 +88,13 @@ function generateShapes(targetDirectory, targetExtension) {
 	transform.translation.y = Math.random() * 20 - 10;
 	transform.translation.z = Math.random() * 20 - 10;
 	*/
-	var anchor = Browser.currentScene.createNode('Anchor');
+	let anchor = Browser.currentScene.createNode('Anchor');
 	console.log(file);
 	anchor.url = [file];
+	anchor.parameter = ["target=_self"];
 	anchor.children.push(shape);
 
-	var imageTexture = Browser.currentScene.createNode('ImageTexture');
+	let imageTexture = Browser.currentScene.createNode('ImageTexture');
 	console.log(url);
 	imageTexture.url = [url];
 	rectappearance.texture = imageTexture;
@@ -104,13 +105,25 @@ function generateShapes(targetDirectory, targetExtension) {
 	transform.children.push(anchor);
 
 	shapeContainer.children.push(transform);
-	var xml = Browser.currentScene.toXMLString();
+
+	// remove Script node
+	const scene = Browser.currentScene;
+	const nodeToRemove = scene.getNamedNode("ScriptDEF");
+	const index = scene.rootNodes.indexOf(nodeToRemove);
+	if (index !== -1) {
+    		scene.rootNodes.splice(index, 1);
+	}
+
+	let xml = Browser.currentScene.toXMLString();
 	console.log(xml);
 	fs.writeFileSync("ContactsApp.x3d", xml);
     }
 }
-function initialize() {
-    var targetDirectory = 'C:/Users/jcarl/glTF-Sample-Models/2.0/';
-    var targetExtension = '.gltf';
+
+async function initialize() {
+    fs = await import('fs');
+    path = await import('path');
+    let targetDirectory = '/home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/';
+    let targetExtension = '.x3d';
     generateShapes(targetDirectory, targetExtension);
 }

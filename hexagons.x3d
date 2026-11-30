@@ -38,6 +38,6 @@
         </Shape>
 	-->
         <Transform rotation="1 0 0 0.385" DEF="shapeContainer"></Transform>
-	<Script url='"hexagons.js"'/>
+	<Script DEF="ScriptDEF" url='"hexagons.mjs"'/>
   </Scene>
 </X3D>
