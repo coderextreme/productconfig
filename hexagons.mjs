@@ -112,7 +112,7 @@ async function generateShapes(targetDirectory, targetExtension) {
 	let imageTexture = x3dscene.createNode('ImageTexture');
 	// console.log(url);
 	imageTexture.url = [url];
-	imageTexture.load = false;
+	imageTexture.load = true;
 	rectappearance.texture = imageTexture;
 	anchor.children.push(rectshape);
 	anchor.children.push(inline);
@@ -125,7 +125,7 @@ async function generateShapes(targetDirectory, targetExtension) {
 	transform.children.push(booleanTrigger);
 	transform.children.push(anchor);
 
-	await Browser.addRoute(touchSensor, "isActive", imageTexture, "set_load");
+	await Browser.addRoute(touchSensor, "isOver", imageTexture, "set_load");
 	await Browser.addRoute(touchSensor, "isActive", anchor, "set_load");
 	await Browser.addRoute(touchSensor, "isActive", inline, "set_load");
 	    /*

@@ -1,5 +1,12 @@
-for i in /home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring/*.x3d
+#!/bin/bash
+items=()
+for item in /home/yottzumm/www.web3d.org/x3d/content/examples/HumanoidAnimation/*/*.x3d
 do
-	echo $i ...
-	node_modules/.bin/x3d-image -a -i $i -o images/`basename "$i" .x3d`.png
+	echo $item ...
+	items+=("-i")
+	items+=("$item")
+	items+=("-o")
+	filename=`basename $item .x3d`.png
+	items+=("images/$filename")
 done
+node_modules/.bin/x3d-image "${items[@]}"
