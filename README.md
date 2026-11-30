@@ -11,18 +11,19 @@ npm run hexagons
 npm start
 ```
 Then CTRL-Click on line to go to local web browser. Or:
-```
-npx sunrize ContactsApp.x3d
-```
-There are a couple of pecularities:
-
-1. Anchors load in Sunrize, but Don't display.
-2. When running in Firefox (see link above), you have to stop the page to get it to work.  Then Anchors work great. If you load images, your load will hang.  Press X.
-
 or run
 ```
 bash doeverything.sh
 ```
+or
+```
+npx sunrize ContactsApp.x3d
+```
+ISSUES: There are a couple of pecularities:
+
+1. Anchors load in Sunrize, but they on't display.
+2. When running in Firefox (see link above), you have to stop the page to get it to work.  Then Anchors work great. If you load images, your load will hang.  Press X.
+
 If you want to regenerate images, run:
 ```
 npm run images
