@@ -149,7 +149,7 @@ async function generateShapes(targetDirectory, targetExtension) {
 
 async function initialize() {
 
-    let targetDirectory = process.env.HOME+'/www.web3d.org/x3d/content/examples/HumanoidAnimation/WinterAndSpring';
+    let targetDirectory = process.env.HOME+'/www.web3d.org/x3d/content/examples/HumanoidAnimation/';
     let targetExtension = '.x3d';
     generateShapes(targetDirectory, targetExtension);
 }
